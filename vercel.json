@@ -20,6 +20,223 @@
       ]
     }
   ],
+  "redirects": [
+    {
+      "source": "/v2/guide/team.html",
+      "destination": "/about/team.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/join.html",
+      "destination": "/about/community-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/examples/",
+      "destination": "https://vuejs.org/examples/#markdown",
+      "permanent": true
+    },
+    {
+      "source": "/v2/examples/commits.html",
+      "destination": "https://vuejs.org/examples/#fetching-data",
+      "permanent": true
+    },
+    {
+      "source": "/v2/examples/modal.html",
+      "destination": "https://vuejs.org/examples/#modal",
+      "permanent": true
+    },
+    {
+      "source": "/v2/examples/grid-component.html",
+      "destination": "https://vuejs.org/examples/#grid",
+      "permanent": true
+    },
+    {
+      "source": "/v2/examples/svg.html",
+      "destination": "https://vuejs.org/examples/#svg",
+      "permanent": true
+    },
+    {
+      "source": "/v2/examples/todomvc.html",
+      "destination": "https://vuejs.org/examples/#todomvc",
+      "permanent": true
+    },
+    {
+      "source": "/v2/examples/tree-view.html",
+      "destination": "https://vuejs.org/examples/#tree",
+      "permanent": true
+    },
+    {
+      "source": "/v2/api/",
+      "destination": "/api/",
+      "permanent": true
+    },
+    {
+      "source": "/v2/api/index.html",
+      "destination": "/api/",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/",
+      "destination": "/guide/introduction.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/index.html",
+      "destination": "/guide/introduction.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/installation.html",
+      "destination": "/guide/quick-start.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/instance.html",
+      "destination": "/guide/essentials/application.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/syntax.html",
+      "destination": "/guide/essentials/template-syntax.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/computed.html",
+      "destination": "/guide/essentials/computed.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/class-and-style.html",
+      "destination": "/guide/essentials/class-and-style.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/conditional.html",
+      "destination": "/guide/essentials/conditional.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/list.html",
+      "destination": "/guide/essentials/list.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/events.html",
+      "destination": "/guide/essentials/event-handling.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/forms.html",
+      "destination": "/guide/essentials/forms.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/components.html",
+      "destination": "/guide/essentials/component-basics.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/components-registration.html",
+      "destination": "/guide/components/registration.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/components-props.html",
+      "destination": "/guide/components/props.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/components-custom-events.html",
+      "destination": "/guide/components/events.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/components-slots.html",
+      "destination": "/guide/components/slots.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/components-dynamic-async.html",
+      "destination": "/guide/built-ins/keep-alive.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/transitions.html",
+      "destination": "/guide/built-ins/transition.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/transitioning-state.html",
+      "destination": "/guide/extras/animation.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/custom-directive.html",
+      "destination": "/guide/reusability/custom-directives.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/render-function.html",
+      "destination": "/guide/extras/render-function.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/plugins.html",
+      "destination": "/guide/reusability/plugins.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/single-file-components.html",
+      "destination": "/guide/scaling-up/sfc.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/testing.html",
+      "destination": "/guide/scaling-up/testing.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/typescript.html",
+      "destination": "/guide/typescript/overview.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/deployment.html",
+      "destination": "/guide/best-practices/production-deployment.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/routing.html",
+      "destination": "/guide/scaling-up/routing.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/state-management.html",
+      "destination": "/guide/scaling-up/state-management.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/ssr.html",
+      "destination": "/guide/scaling-up/ssr.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/security.html",
+      "destination": "/guide/best-practices/security.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/guide/reactivity.html",
+      "destination": "/guide/extras/reactivity-in-depth.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2/:path*",
+      "destination": "https://v2.vuejs.org/v2/:path*?redirect=true",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/:path*",
