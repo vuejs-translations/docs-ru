@@ -53,6 +53,10 @@ $ yarn dlx create-vue@latest
 ```sh [bun]
 $ bun create vue@latest
 ```
+
+```sh [vite+]
+$ vp create vue@latest
+```
 :::
 
 Команда установит и запустит [create-vue](https://github.com/vuejs/create-vue) — официальный инструмент для развёртывания проектов Vue. Также после запуска будут выводиться подсказки для выбора ряда дополнительных функций, таких как TypeScript или поддержка тестирования:
@@ -99,6 +103,11 @@ $ bun install
 $ bun run dev
 ```
 
+```sh-vue [vite+]
+$ cd {{'<your-project-name>'}}
+$ vp install
+$ vp run dev
+
 :::
 
 
@@ -127,6 +136,10 @@ $ yarn build
 
 ```sh [bun]
 $ bun run build
+```
+
+```sh [vite+]
+$ vp run build
 ```
 
 :::

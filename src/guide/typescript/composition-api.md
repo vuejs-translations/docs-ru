@@ -217,6 +217,51 @@ export default defineComponent({
 })
 ```
 
+## Типизация слотов компонента {#typing-component-slots}
+
+В `<script setup>` слоты можно типизировать с помощью макроса `defineSlots()` <sup class="vt-badge" data-text="3.3+" />. Он принимает литерал типа, в котором каждый ключ — это имя слота, а каждое значение — функция, принимающая входные параметры этого слота:
+
+```vue
+<script setup lang="ts">
+defineSlots<{
+  default(props: { msg: string }): any
+}>()
+</script>
+
+<template>
+  <slot msg="hello" />
+</template>
+```
+
+Хотя Vue может вывести типы слотов из использования `<slot>` в шаблоне, `defineSlots()` позволяет объявить явный контракт, чтобы родительские компоненты получали более качественную проверку типов и автодополнение для имён слотов и их входных параметров. Подробнее см. в разделе [defineSlots()](/api/sfc-script-setup#defineslots).
+
+### Проброс слотов в рекурсивных компонентах {#forwarding-slots-in-recursive-components}
+
+Компонент может пробросить все входные параметры слота в слот дочернего компонента с помощью `<template #default="slotProps"><slot v-bind="slotProps" /></template>`. Если этот дочерний компонент является самим компонентом, то есть [рекурсивным компонентом](/api/sfc-script-setup#recursive-components), TypeScript не сможет вывести тип `slotProps` и сообщит об ошибке `'slotProps' implicitly has type 'any'`, если тип слота не объявлен явно с помощью `defineSlots()`:
+
+<script setup lang="ts">
+const props = defineProps<{ tier: number }>()
+
+defineSlots<{
+  default(props: { value: number }): any
+}>()
+</script>
+
+<template>
+  <div>
+    <TreeNode v-if="props.tier > 1" :tier="props.tier - 1">
+      <template #default="slotProps">
+        <slot v-bind="slotProps" />
+      </template>
+    </TreeNode>
+    <div v-else>
+      <slot :value="props.tier" />
+    </div>
+  </div>
+</template>
+```
+
+
 ## Типизация `ref()` {#typing-ref}
 
 Ссылки выводят тип из начального значения:

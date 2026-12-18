@@ -47,6 +47,10 @@ $ yarn dlx create-vue@latest
 $ bun create vue@latest
 ```
 
+```sh [vite+]
+$ vp create vue@latest
+```
+
 :::
 
 Эта команда установит и выполнит [create-vue](https://github.com/vuejs/create-vue), официальный инструмент для инициализации проекта Vue.
