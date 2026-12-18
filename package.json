@@ -24,7 +24,6 @@
     "oxc-minify": "^0.124.0",
     "typescript": "^5.9.3",
     "vitepress-plugin-group-icons": "^1.7.3",
-    "vitepress-plugin-llms": "^1.12.0",
     "vue-tsc": "^3.2.6"
   },
   "engines": {
